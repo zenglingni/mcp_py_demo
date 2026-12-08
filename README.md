@@ -147,3 +147,17 @@ git push -u origin main
 如果发现 `.env` 被加进去了，立刻执行 `git rm --cached .env`，然后再提交。
 
 完成这三步，你就拥有了一个非常拿得出手的开源 Demo 啦！以后再基于这个模板去接入更多 MCP 工具（比如你的 flomo 工具），也极其方便。
+
+
+
+---
+
+### 💡 接下来如何用它上传 GitHub？
+
+如果你想把这份文档和代码一起推送到 GitHub，可以在终端执行：
+
+```zsh
+# 确保你在 mcp_py_demo 目录下
+git add README.md
+git commit -m "docs: add README with EvalScope integration and troubleshooting"
+git push
