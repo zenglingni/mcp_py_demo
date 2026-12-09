@@ -1,0 +1,2 @@
+[{"role": "user", "content": "帮我跟王五打个招呼"}, {"role": "assistant", "content": "好的，正在向王五问好。"}, {"role": "user", "content": "再帮我计算 123 加上 456 等于多少"}]
+[{"role": "user", "content": "计算 10 乘以 20 的结果"}, {"role": "assistant", "content": "10 乘以 20 的结果是 200。"}, {"role": "user", "content": "刚才的结果再加上 50 是多少？"}]
